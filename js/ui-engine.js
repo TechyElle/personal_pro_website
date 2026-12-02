@@ -325,6 +325,10 @@ export class UiEngine {
     try {
       const container = document.getElementById("tech-stack");
       const categoryLabels = {
+        governanceQuality: "Governance & Quality",
+        aiData: "AI & Data",
+        programmingDev: "Programming & Development",
+        networkingSecurity: "Networking & Security",
         networkOps: "Network Engineering & Operations",
         electronicsComms: "Electronics & Communications Engineering",
         facilitiesSite: "Facilities & Site Engineering",
@@ -332,7 +336,6 @@ export class UiEngine {
         toolsLanguages: "Tools & Languages",
         itSupport: "IT Support & Troubleshooting",
         systemsMaintenance: "Systems & Software Maintenance",
-        networkingSecurity: "Networking Fundamentals & IT Security",
         toolsPlatforms: "Tools & Platforms",
         clientTeam: "Client & Team Support",
         frontend: "Frontend Architecture",
@@ -341,14 +344,17 @@ export class UiEngine {
       };
 
       const categoryIcons = {
+        governanceQuality: "⚖️",
+        aiData: "🧠",
+        programmingDev: "💻",
+        networkingSecurity: "🔒",
+        toolsLanguages: "🛠️",
         networkOps: "🌐",
         electronicsComms: "⚡",
         facilitiesSite: "🛠️",
         documentationReporting: "📋",
-        toolsLanguages: "💻",
         itSupport: "🛠️",
         systemsMaintenance: "💻",
-        networkingSecurity: "🌐",
         toolsPlatforms: "⚡",
         clientTeam: "🤝",
       };

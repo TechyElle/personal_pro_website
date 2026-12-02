@@ -26,7 +26,7 @@ export class PortfolioDataHolder {
 }
 
 const RESUME_PDF_URI =
-  "docs/CielleMae_Penamora_Globe_OJT_Network_Infrastructure_Resume.pdf";
+  "docs/CielleMae_Penamora_Globe_OJT_AI_Privacy_GRC_Resume.pdf";
 
 // static configuration dataset decoupled from view logic
 export const portfolioConfig = new PortfolioDataHolder({
@@ -34,53 +34,78 @@ export const portfolioConfig = new PortfolioDataHolder({
   handle: "@TechyElle",
   location: "📍 Sampaloc, Manila, Philippines",
   roles: [
-    "Network Infrastructure",
-    "Electronics & Communications",
-    "Equipment & Site Support",
+    "AI & Privacy GRC",
+    "Governance, Risk & Compliance",
+    "Backend Development (Python · FastAPI)",
     "Enterprise Networking Cadet",
     "BS Computer Engineering (PUP)",
   ],
   typingPhrases: [
     "I'm Elle",
-    "Engineering & Network Infrastructure OJT",
-    "Enterprise Networking Cadet @ Cisco NetConnect",
-    "Cisco CCNA 200-301 Candidate",
-    "LAN/Wi-Fi, Routing & Switching",
-    "Electronics & Communications Hardware",
-    "Equipment & Site Troubleshooting",
+    "AI & Privacy GRC OJT Applicant",
+    "Backend Lead @ TALAS · Python · FastAPI · SQLite",
+    "RBAC · RTM · Audit Revision Tracking",
+    "Cisco CCNA 200-301 (In Progress)",
+    "Quality Planning · QMS · APQP",
+    "Technical Documentation & Requirements Scoping",
     "BS Computer Engineering @ PUP Manila",
   ],
   achievements: [
     "BS Computer Engineering",
     "PUP Manila (08/2024 – Present)",
+    "Backend Lead – TALAS (11/2026)",
     "Enterprise Networking Cadet (Cisco NetConnect)",
     "CCNA 200-301 In Progress",
     "Cisco NetAcad Certified (Oct 2026)",
+    "DataCamp Scholar (May 2026)",
+    // FLAGGED: "Harvard CS50P Alum" — the SafeBite project (CS50P Final Project)
+    // is in the resume but CS50P is not listed in Certifications & Training.
+    // Kept pending your decision — remove this line to drop the pill.
     "Harvard CS50P Alum",
-    "DataCamp Certified",
-    "School of Leaders 1 Awardee",
   ],
   funBadges: [
-    { label: "network-infrastructure", theme: "badge-purple" },
-    { label: "cisco-netconnect-cadet", theme: "badge-blue" },
-    { label: "ccna-in-progress", theme: "badge-cyan" },
-    { label: "electronics-comms", theme: "badge-pink" },
-    { label: "equipment-site-support", theme: "badge-purple" },
+    { label: "ai-privacy-grc", theme: "badge-purple" },
+    { label: "backend-lead-talas", theme: "badge-blue" },
+    { label: "rbac-rtm-quality", theme: "badge-cyan" },
+    { label: "ccna-in-progress", theme: "badge-pink" },
+    { label: "technical-documentation", theme: "badge-purple" },
   ],
   about: [
-    "Third-year BS Computer Engineering student at the Polytechnic " +
-      "University of the Philippines and Enterprise Networking Cadet at " +
-      "Cisco NetConnect PUP Manila, seeking an OJT in Engineering & " +
-      "Network Infrastructure.",
-    "Hands-on foundation in network engineering and operations, " +
-      "electronics and communications hardware, and equipment setup and " +
-      "troubleshooting, backed by technical documentation and project " +
-      "coordination experience.",
-    "Currently preparing for the Cisco CCNA 200-301 (OSPF, RSTP, WLC, " +
-      "DHCP snooping & DAI, routing table analysis) and eager to learn " +
-      "industry best practices from experienced engineers.",
+    "Third-year BS Computer Engineering student (Web & Mobile Systems) " +
+      "seeking a voluntary internship (minimum 300 hours, part-time) in " +
+      "AI and privacy governance, risk and compliance.",
+    "Backend lead on a quality-assurance platform with role-based access " +
+      "control, traceability records and audit-style revision tracking. " +
+      "Experienced in technical documentation, requirements scoping and " +
+      "quality planning, with AI fundamentals and networking training.",
+    "Reliable, quick to learn, and comfortable working with both technical " +
+      "teams and non-technical stakeholders.",
   ],
   experience: [
+    {
+      title: "Backend Lead, TALAS (Teaching and Learning Alignment System)",
+      company:
+        "Software Process and Product Quality course project | " +
+        "Polytechnic University of the Philippines, Manila",
+      year: "11/2026 – Present",
+      details: [
+        "Lead backend development of a syllabus alignment and " +
+          "quality-assurance platform (Python, FastAPI, SQLite) that " +
+          "applies deterministic rule checks, revision records and DOCX " +
+          "exports, with an AI assistant that is off by default and keeps " +
+          "people in the review loop.",
+        "Own backend tasks: data model review, an institution-profile " +
+          "table with versioned schema migrations, and access-control fixes " +
+          "so users cannot view other users' draft syllabi and student-ID " +
+          "sign-up is off by default.",
+        "Prepare the requirements traceability matrix (RTM) linking " +
+          "requirements to screens and tests, and the in-scope coverage " +
+          "report used for quality review.",
+        "Review teammates' pull requests for defects and release readiness " +
+          "before final review, following a GitHub sprint workflow with CI " +
+          "tests and contract checks.",
+      ],
+    },
     {
       title: "Enterprise Networking Cadet",
       company:
@@ -88,39 +113,10 @@ export const portfolioConfig = new PortfolioDataHolder({
         "Polytechnic University of the Philippines, Manila",
       year: "10/2026 – Present",
       details: [
-        "Member of the Enterprise Networking department, building " +
-          "hands-on skills in routing, switching, and wireless toward the " +
-          "Cisco CCNA 200-301 (OSPF, RSTP, WLC, DHCP snooping & DAI).",
-      ],
-    },
-    {
-      title:
-        "Document Services & Equipment Production Assistant",
-      company:
-        "KNJ Printing — School/Office Publishing Services | Infanta, Quezon",
-      year: "07/2026 – 09/2026",
-      details: [
-        "Set up, operated, and troubleshot printing, binding, and " +
-          "large-format equipment, diagnosing faults and resolving them " +
-          "on the spot to keep same-day turnaround.",
-        "Maintained accurate customer order records and job " +
-          "documentation using Microsoft Word, Excel, and Outlook.",
-      ],
-    },
-    {
-      title: "Team Leader, Full Stack",
-      company:
-        "Xontrix — AI-Powered Electronics E-Commerce Platform " +
-        "(microcontrollers, IoT, robotics, breadboards) | Manila",
-      year: "01/2026 – 05/2026",
-      details: [
-        "Led a team building an electronics components platform " +
-          "covering microcontrollers, IoT parts, robotics, and " +
-          "breadboard kits, coordinating tasks and timelines.",
-        "Set up and maintained development environments and devices, " +
-          "resolving hardware and software issues.",
-        "Documented technical issues, configurations, and resolutions; " +
-          "maintained backups and version control (Git/GitHub).",
+        "Train in routing, switching, and wireless networking toward the " +
+          "Cisco CCNA 200-301 certification.",
+        "Practice hands-on configuration of OSPF, RSTP, WLC, DHCP " +
+          "snooping, and Dynamic ARP Inspection (DAI).",
       ],
     },
     {
@@ -129,11 +125,23 @@ export const portfolioConfig = new PortfolioDataHolder({
         "PUP Seeds of the Nations (PUP SONS) | Manila, Philippines",
       year: "08/2025 – 08/2026",
       details: [
-        "Coordinated with an external IT Consultant from Deloitte to " +
-          "plan and run a Python Mentorship Workshop, managing " +
-          "logistics and stakeholder communication.",
-        "Led timelines and progress tracking across officer committees; " +
-          "prepared reports, letters, and member records.",
+        "Led officer committees, setting timelines and tracking progress " +
+          "across organization projects.",
+        "Scoped requirements and documentation for Harvest, an automated " +
+          "member-tracking platform; coordinated with a Deloitte IT " +
+          "consultant to run a Python Mentorship Workshop.",
+      ],
+    },
+    {
+      title: "Team Leader, Full Stack",
+      company:
+        "Xontrix — AI-Powered Electronics E-Commerce Platform | Manila",
+      year: "04/2026 – 07/2026",
+      details: [
+        "Led a team in building and deploying a full-stack e-commerce " +
+          "platform (TypeScript, React, Node.js); managed the GitHub " +
+          "repository with branch protection and backups, and documented " +
+          "technical issues and resolutions.",
       ],
     },
     {
@@ -163,47 +171,43 @@ export const portfolioConfig = new PortfolioDataHolder({
     },
   ],
   techStack: {
-    networkOps: [
-      "LAN / Wi-Fi Troubleshooting",
-      "IP Configuration",
-      "Basic Cabling",
-      "Routers, Switches & APs",
+    governanceQuality: [
+      "Technical Documentation",
+      "Requirements Traceability (RTM)",
+      "Quality Planning (QMS, APQP)",
+      "Access-Control Testing",
+      "Issue Logs & Revision Tracking",
+      "In-Scope Coverage Reports",
+      "PR Review & Release Readiness",
+    ],
+    aiData: [
+      "DataCamp AI Fundamentals",
+      "Data Literacy",
+      "Python",
+      "SQL & MySQL",
+      "Excel & Data Reporting",
+      "AI-Powered Project Management",
+    ],
+    programmingDev: [
+      "Python & FastAPI",
+      "JavaScript & TypeScript",
+      "C++",
+      "React & Node.js",
+      "OpenCV & PyQt6",
+      "Git & GitHub (Branch Protection, CI)",
+      "SQLite & MySQL",
+    ],
+    networkingSecurity: [
       "CCNA 200-301 (In Progress)",
+      "Routing & Switching",
+      "Wireless Networking",
       "OSPF & RSTP",
-      "WLC & Wireless",
+      "WLC",
       "DHCP Snooping & DAI",
-      "Routing Table Analysis",
-    ],
-    electronicsComms: [
-      "Breadboards & Prototyping",
-      "Microcontrollers",
-      "IoT Components",
-      "Robotics Kits",
-      "Circuit Prototyping",
-      "Hardware Fault Diagnosis",
-      "Component Assembly & Testing",
-    ],
-    facilitiesSite: [
-      "Equipment Installation",
-      "Device & Workstation Setup",
-      "Preventive Maintenance",
-      "On-site Troubleshooting",
-      "Printing & Binding Hardware",
-      "Large-Format Equipment",
-    ],
-    documentationReporting: [
-      "Technical Issue Logs",
-      "Configuration Records",
-      "Resolution Reports",
-      "Microsoft Word & Excel",
-      "PowerPoint & Outlook",
-      "Project Quality Planning",
     ],
     toolsLanguages: [
-      "Python",
-      "Git / GitHub",
-      "MySQL",
-      "Windows OS Setup",
+      "Microsoft Word & Excel",
+      "PowerPoint & Outlook",
       "English (Fluent)",
       "Filipino (Native)",
     ],
@@ -213,13 +217,13 @@ export const portfolioConfig = new PortfolioDataHolder({
       title: "ocr_multimodal_braille_terminal",
       description:
         "Computer Engineering Thesis: Developing an OCR-integrated, " +
-        "multimodal Braille terminal that combines electronics hardware " +
-        "with software to make printed text accessible to visually " +
-        "impaired users. Prepared quality planning, team structure, " +
-        "testing, and documentation compilation.",
+        "multimodal Braille terminal (C++, Python) that makes printed text " +
+        "accessible to visually impaired users. Prepared quality planning " +
+        "documentation covering team structure, testing, and document " +
+        "compilation (QMS and APQP coursework).",
       language: "C++ / Python",
       languageColor: "#f34b7d",
-      tags: ["Hardware", "Embedded", "OCR", "Accessibility", "Thesis"],
+      tags: ["Hardware", "Embedded", "OCR", "Accessibility", "QMS/APQP", "Thesis"],
       link: "https://github.com/TechyElle",
       branch: "main",
       stars: "0",
@@ -229,9 +233,7 @@ export const portfolioConfig = new PortfolioDataHolder({
       title: "safebite_bacteria_scanner",
       description:
         "Harvard CS50P Final Project. Built and tested a food safety " +
-        "bacteria scanner using Python, PyQt6, and OpenCV, including " +
-        "complete installation, configuration, and troubleshooting across " +
-        "development environments.",
+        "bacteria scanner using Python, PyQt6, and OpenCV.",
       language: "Python",
       languageColor: "#3572A5",
       tags: ["Python", "PyQt6", "OpenCV"],
@@ -240,21 +242,27 @@ export const portfolioConfig = new PortfolioDataHolder({
       stars: "0",
       forks: "0",
     },
+    // FLAGGED: xontrix_ecommerce_platform — now listed under Experience in the
+    // new resume (not as a standalone project). Kept here pending your decision.
+    // Remove this block to drop it from the Projects grid.
     {
       title: "xontrix_ecommerce_platform",
       description:
-        "AI-Powered Electronics E-Commerce Platform covering " +
-        "microcontrollers, IoT parts, robotics, and breadboard kits. " +
-        "Led dev environment setup, hardware/software troubleshooting, " +
-        "and Git version control.",
+        "AI-Powered Electronics E-Commerce Platform (TypeScript, React, " +
+        "Node.js). Led team, managed GitHub repository with branch " +
+        "protection and backups, and documented technical issues and " +
+        "resolutions.",
       language: "TypeScript",
       languageColor: "#3178c6",
-      tags: ["TypeScript", "React", "Node.js", "Electronics"],
+      tags: ["TypeScript", "React", "Node.js"],
       link: "https://github.com/TechyElle/aipowered_e-commerce_webapp",
       branch: "main",
       stars: "0",
       forks: "1",
     },
+    // FLAGGED: harvest_member_tracker — mentioned in PUP SONS experience bullet
+    // but not listed as a standalone project in the new resume.
+    // Remove this block to drop it from the Projects grid.
     {
       title: "harvest_member_tracker",
       description:
@@ -269,42 +277,28 @@ export const portfolioConfig = new PortfolioDataHolder({
       stars: "0",
       forks: "0",
     },
-    {
-      title: "botwizer",
-      description:
-        "Social media AI bot using computer vision to emulate " +
-        "human interactions. Gold Student Choice Award winner.",
-      language: "Python",
-      languageColor: "#3572A5",
-      tags: ["Python", "OpenCV", "Automation"],
-      link: "https://github.com/TechyElle/botwizer",
-      branch: "master",
-      stars: "0",
-      forks: "0",
-    },
-    {
-      title: "ai_agent_workflow_builder",
-      description:
-        "Interactive workflow canvas and visual orchestrator " +
-        "for autonomous AI agents.",
-      language: "CSS / JS",
-      languageColor: "#563d7c",
-      tags: ["JavaScript", "CSS3", "Workflows"],
-      link: "https://github.com/TechyElle/ai_agent_workflow_builder",
-      branch: "main",
-      stars: "0",
-      forks: "0",
-    },
   ],
   certifications: [
     {
       name: "Cisco CCNA 200-301 (In Progress)",
       issuer: "Cisco",
       date: "In Progress",
-      category: "Networking & Infrastructure",
+      category: "Networking & Security",
     },
     {
-      name: "Network Technician & IT Customer Support Basics",
+      name: "Network Technician Career Path",
+      issuer: "Cisco Networking Academy",
+      date: "Oct 2026",
+      category: "Networking & Support",
+    },
+    {
+      name: "Network Support and Security",
+      issuer: "Cisco Networking Academy",
+      date: "Oct 2026",
+      category: "Networking & Support",
+    },
+    {
+      name: "IT Customer Support Basics",
       issuer: "Cisco Networking Academy",
       date: "Oct 2026",
       category: "Networking & Support",
@@ -323,21 +317,18 @@ export const portfolioConfig = new PortfolioDataHolder({
     },
     {
       name: "AI-Powered Project Manager Masterclass",
-      issuer: "Masterclass",
+      issuer: "DataCamp",
       date: "Dec 2025",
-      category: "Project Management",
+      category: "AI & Project Management",
     },
+    // FLAGGED: CS50P cert — SafeBite (CS50P Final Project) is in the resume but
+    // CS50P is not listed in the Certifications & Training section of the new resume.
+    // Remove this block to drop it from the Certifications list.
     {
       name: "CS50P: Programming with Python",
       issuer: "Harvard University",
       date: "CS50x Alum",
       category: "Computer Science",
-    },
-    {
-      name: "School of Leaders 1",
-      issuer: "Most Outstanding Awardee",
-      date: "Honors",
-      category: "Leadership & Honors",
     },
   ],
   recommendations: [],
@@ -362,20 +353,6 @@ export const portfolioConfig = new PortfolioDataHolder({
       category: "Industry Mentorship & Training",
       badgeType: "blue",
       url: "https://github.com/TechyElle",
-    },
-    {
-      name: "Junior Philippine Computer Society",
-      role: "Member",
-      category: "National Student Computing Society",
-      badgeType: "green",
-      url: "https://jpcs.org",
-    },
-    {
-      name: "Data Engineering Pilipinas",
-      role: "Community Member",
-      category: "Philippine Data Community",
-      badgeType: "purple",
-      url: "https://www.facebook.com/groups/dataengineeringph",
     },
   ],
   contactChannels: [
@@ -427,7 +404,7 @@ export const portfolioConfig = new PortfolioDataHolder({
     {
       id: "resume",
       label: "Official Resume",
-      value: "CielleMae_Penamora_Globe_OJT_Network_Infrastructure_Resume.pdf",
+      value: "CielleMae_Penamora_Globe_OJT_AI_Privacy_GRC_Resume.pdf",
       url: RESUME_PDF_URI,
       badge: "PDF / CV",
       icon: "resume",
@@ -438,7 +415,7 @@ export const portfolioConfig = new PortfolioDataHolder({
     {
       label: "Resume (PDF)",
       url: RESUME_PDF_URI,
-      meta: "Globe OJT Network Infrastructure Resume",
+      meta: "Globe OJT AI & Privacy GRC Resume",
     },
     {
       label: "GitHub",
@@ -469,7 +446,7 @@ export const portfolioConfig = new PortfolioDataHolder({
     },
     {
       label: "Download / View Resume",
-      meta: "CielleMae_Penamora_Globe_OJT_Network_Infrastructure_Resume.pdf",
+      meta: "CielleMae_Penamora_Globe_OJT_AI_Privacy_GRC_Resume.pdf",
       url: RESUME_PDF_URI,
     },
     {
@@ -511,60 +488,67 @@ export const portfolioConfig = new PortfolioDataHolder({
     },
   ],
   coverLetter: {
-    title: "Engineering & Network Infrastructure Cover Letter",
+    title: "AI & Privacy GRC Cover Letter",
     senderName: "Cielle Mae C. Peñamora",
     senderCity: "Sampaloc, Manila, Philippines",
     senderEmail: "penamoraciellemae@gmail.com",
     senderPhone: "0907 582 5520",
-    dateText: "Academic Year 2025 – 2026",
-    recipientTitle: "Engineering & Network Infrastructure Hiring Team",
-    roleTarget: "OJT in Engineering & Network Infrastructure",
+    dateText: "Academic Year 2026 – 2027",
+    recipientTitle: "AI & Privacy GRC Hiring Team",
+    roleTarget: "OJT in AI & Privacy Governance, Risk and Compliance",
     salutation: "Dear Hiring Team,",
     paragraphs: [
-      "I am writing to express my strong interest in the Engineering & " +
-        "Network Infrastructure On-the-Job Training (OJT) position. " +
-        "I am a third-year BS Computer Engineering student at the " +
-        "Polytechnic University of the Philippines (PUP Manila) and an " +
-        "Enterprise Networking Cadet at Cisco NetConnect PUP Manila, " +
-        "eager to contribute hands-on technical skills and learn industry " +
-        "best practices within your infrastructure and operations teams.",
-      "Through my cadetship in Cisco NetConnect PUP Manila's Enterprise " +
-        "Networking department, I have developed a strong practical " +
-        "foundation in routing, switching, and wireless architectures while " +
-        "actively preparing for the Cisco CCNA 200-301 certification. My " +
-        "coursework and lab training cover core concepts including OSPF " +
-        "routing, RSTP, Wireless LAN Controllers (WLC), DHCP snooping, " +
-        "Dynamic ARP Inspection (DAI), and routing table analysis, " +
-        "supported by Cisco Networking Academy certifications in Network " +
-        "Technician and IT Customer Support Basics.",
-      "In addition to network operations, I bring substantial hands-on " +
-        "experience with hardware diagnostics, site equipment, and " +
-        "electronics. At KNJ Printing (July – September 2026), I set up, " +
-        "operated, and troubleshot large-format printing and production " +
-        "hardware on-site, diagnosing hardware faults to maintain " +
-        "same-day delivery SLAs while logging job documentation. As Full " +
-        "Stack Team Leader for Xontrix (January – May 2026), I led " +
-        "development of an electronics platform spanning microcontrollers, " +
-        "IoT components, and breadboards, while configuring team " +
-        "workstation environments and enforcing version control " +
-        "(Git/GitHub). Furthermore, my Computer Engineering thesis " +
-        "centers on an OCR-integrated multimodal Braille terminal, " +
-        "bridging embedded hardware and accessibility software under " +
-        "structured quality planning.",
-      "As President of PUP Seeds of the Nations (August 2025 – August " +
-        "2026), I partnered with an external IT Consultant from Deloitte " +
-        "to coordinate a Python Mentorship Workshop, proving my ability " +
-        "to manage technical timelines, communicate cross-functionally, " +
-        "and uphold rigorous documentation standards.",
-      "With a solid blend of network engineering, hardware " +
-        "troubleshooting, and collaborative problem-solving, I am ready to " +
-        "add immediate value to your network infrastructure operations. " +
-        "Thank you for your time and consideration, and I welcome the " +
-        "opportunity to discuss my qualifications in an interview.",
+      "I am writing to express my strong interest in an On-the-Job " +
+        "Training (OJT) position in AI and Privacy Governance, Risk and " +
+        "Compliance. I am a third-year BS Computer Engineering student " +
+        "(Web & Mobile Systems) at the Polytechnic University of the " +
+        "Philippines (PUP Manila), seeking a voluntary internship of at " +
+        "least 300 hours where I can contribute to governance, compliance, " +
+        "and responsible-AI work while learning from experienced practitioners.",
+      "My most directly relevant experience is as Backend Lead on TALAS " +
+        "(Teaching and Learning Alignment System), a syllabus " +
+        "quality-assurance platform built for our Software Process and " +
+        "Product Quality course. I own the backend in Python and FastAPI, " +
+        "and I designed the access-control layer so users cannot view " +
+        "other users' draft syllabi and student-ID self-registration is " +
+        "off by default — a deliberate data-minimisation decision. The " +
+        "platform\u2019s AI assistant is off by default, keeping every review " +
+        "decision with a human. I prepared the Requirements Traceability " +
+        "Matrix (RTM) linking each requirement to screens and test cases, " +
+        "and the in-scope coverage report used for quality review, and I " +
+        "enforce release readiness through PR reviews and GitHub CI " +
+        "contract checks.",
+      "I apply the same documentation discipline in my Computer " +
+        "Engineering thesis, an OCR-integrated Braille terminal where I " +
+        "prepared quality planning documentation (QMS and APQP coursework) " +
+        "covering team structure, testing, and document compilation. As " +
+        "Team Leader of Xontrix (April \u2013 July 2026), I managed the " +
+        "GitHub repository with branch protection and backups and maintained " +
+        "a full log of technical issues and resolutions \u2014 the kind of " +
+        "audit-trail habit that carries directly into GRC practice.",
+      "As President of PUP Seeds of the Nations (August 2025 \u2013 August " +
+        "2026), I scoped requirements and documentation for Harvest, an " +
+        "automated member-tracking platform, and coordinated with an " +
+        "external IT Consultant from Deloitte to plan and deliver a " +
+        "Python Mentorship Workshop \u2014 experience in cross-functional " +
+        "communication and structured project governance that I would " +
+        "bring to your team.",
+      "As an Enterprise Networking Cadet at Cisco NetConnect PUP Manila, " +
+        "I am actively preparing for the Cisco CCNA 200-301, practising " +
+        "OSPF, RSTP, WLC, DHCP snooping, and Dynamic ARP Inspection. " +
+        "Network security fundamentals and an understanding of how data " +
+        "moves and where controls sit complement any GRC role that covers " +
+        "infrastructure risk.",
+      "With hands-on experience in access control, audit-style " +
+        "traceability, quality planning, and responsible-AI design, I am " +
+        "ready to contribute meaningfully to your GRC team. Thank you for " +
+        "your time and consideration; I would welcome the chance to discuss " +
+        "my qualifications further.",
     ],
     signOff: "Sincerely,",
     signeeName: "Cielle Mae C. Peñamora",
     signeeRole:
-      "BS Computer Engineering • Enterprise Cadet, Cisco NetConnect PUP",
+      "BS Computer Engineering \u2022 Backend Lead, TALAS | " +
+      "Cisco NetConnect Cadet, PUP Manila",
   },
 });
